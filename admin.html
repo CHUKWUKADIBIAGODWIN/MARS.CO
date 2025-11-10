@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Admin Dashboard - Mars.co</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <h1>Mars.co Shipping Admin</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="track.html">Track Shipment</a>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Admin Dashboard</h2>
+
+        <section id="add-shipment">
+            <h3>Add New Shipment</h3>
+            <form id="shipmentForm">
+                <input type="text" id="sender" placeholder="Sender" required>
+                <input type="text" id="recipient" placeholder="Recipient" required>
+                <input type="text" id="address" placeholder="Address" required>
+                <input type="text" id="trackingId" placeholder="Tracking ID" required>
+                <select id="status">
+                    <option>Processing</option>
+                    <option>In Transit</option>
+                    <option>Delivered</option>
+                </select>
+                <button type="submit">Add Shipment</button>
+            </form>
+        </section>
+
+        <section id="shipments">
+            <h3>All Shipments</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Tracking ID</th>
+                        <th>Sender</th>
+                        <th>Recipient</th>
+                        <th>Address</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody id="shipmentTable"></tbody>
+            </table>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Mars.co Shipping</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
